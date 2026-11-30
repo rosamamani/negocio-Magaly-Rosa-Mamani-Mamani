@@ -4,7 +4,7 @@
 * **Apellidos:** Mamani Mamani
 * **Nombres:** Magaly Rosa
 * **Paralelo:** B
-* **CI:** 12345678
+* **CI:** 13827503
 * **Fecha:** Octubre - 2026
 
 ## Estado del Proyecto
